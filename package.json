@@ -1,0 +1,17 @@
+{
+  "name": "poker-chips",
+  "version": "1.0.0",
+  "description": "Simple poker chip & bet tracker. In-memory rooms, no database.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/game.test.js"
+  },
+  "engines": {
+    "node": ">=15"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "ws": "^8.23.4"
+  }
+}
